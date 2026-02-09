@@ -1,6 +1,6 @@
 import '../styles/globals.css';
 import Navbar from './Navbar';
-import 'highlight.js/styles/atom-one-dark.css';
+import 'highlight.js/styles/github.css';
 
 export default function RootLayout({
 	children,
@@ -10,7 +10,7 @@ export default function RootLayout({
 	return (
 		<html lang="en">
 			<head />
-			<body className="bg-brand-900 text-white">
+			<body className="bg-brand-100 text-brand-900">
 				<header>
 					<Navbar />
 				</header>

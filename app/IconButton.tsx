@@ -7,7 +7,7 @@ type Props = {
 const IconButton = ({ children, ...props }: Props) => {
 	return (
 		<button
-			className="border p-2 rounded-lg hover:bg-white/20 transition-all duration-200 active:opacity-80"
+			className="border p-2 rounded-lg hover:bg-black/5 transition-all duration-200 active:opacity-80"
 			{...props}
 		>
 			{children}

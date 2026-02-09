@@ -69,13 +69,13 @@ const Navbar = (props: Props) => {
 				</div>
 				{isOpen && (
 					<>
-						<div className="md:hidden bg-brand-800 rounded-lg p-4 absolute top-full left-5 right-5">
+						<div className="md:hidden bg-white border border-brand-200 rounded-lg p-4 absolute top-full left-5 right-5 shadow-sm">
 							<ul className="">
 								{NAV_LINKS.map((link) => (
 									<li key={link.href}>
 										<Link
 											onClick={onToggle}
-											className="block hover:bg-white/10 p-2 rounded-lg hover:text-indigo-300"
+											className="block hover:bg-black/5 p-2 rounded-lg hover:text-blue-700"
 											href={link.href}
 										>
 											{link.label}

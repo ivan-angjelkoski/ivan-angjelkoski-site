@@ -5,7 +5,7 @@ type Props = {};
 
 const CurrentWork = (props: Props) => {
 	return (
-		<div className='border-t border-white py-5'>
+		<div className='border-t border-brand-200 py-5'>
 			<h1 className='text-2xl'>Working at</h1>
 			<div className='flex justify-center'>
 				<a

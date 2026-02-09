@@ -47,3 +47,12 @@ label {
 .skills_section p {
 	@apply my-5 tracking-wider text-lg border-l-2 pl-4 hover:border-blue-400 leading-relaxed;
 }
+
+/* Light mode baseline */
+body {
+	@apply bg-brand-100 text-brand-900;
+}
+
+a {
+	@apply text-blue-700 hover:text-blue-800;
+}
